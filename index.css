@@ -1,0 +1,198 @@
+h1 {
+  color: #402909;
+  font-size: 48px;
+}
+
+body  {font-family: "chango";}
+
+div {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 14px;
+	border-radius: 8px;
+}
+
+h2 {
+	font-size: 72px;
+}
+
+img {
+	display: none;
+}
+
+.E5D3E4 {
+	background-color: #e5d3e4;
+	color: #4d254a;
+}
+
+.BAECE7 {
+	background-color: #baece7;
+	color: #214441;
+}
+
+.FFC776 {
+	background-color: #ffc776;
+	color: #402909;
+}
+
+.F26046 {
+	background-color: #f26046;
+	color: #ffffff;
+}
+
+.case {
+	display: grid;
+	grid-template-areas:
+		"m13 m3"
+		"m8 m6"
+		"m22 m19"
+		"m17 m15"
+		"m9 m11"
+		"m24 m1"
+		"m4 m18"
+		"m7 m12"
+		"m16 m20"
+		"m14 m2"
+		"m21 m5"
+		"m23 m10";
+	gap: 10px;
+	background-color: #39511a;
+	padding: 12px;
+}
+
+#vingth-quatre {
+	grid-area: m24;
+}
+
+#m23 {
+	grid-area: m23;
+}
+#m22 {
+	grid-area: m22;
+}
+#m21 {
+	grid-area: m21;
+}
+#m20 {
+	grid-area: m20;
+}
+#m19 {
+	grid-area: m19;
+}
+#m18 {
+	grid-area: m18;
+}
+#m17 {
+	grid-area: m17;
+}
+#m16 {
+	grid-area: m16;
+}
+#m15 {
+	grid-area: m15;
+}
+#m14 {
+	grid-area: m14;
+}
+#m13 {
+	grid-area: m13;
+}
+#m12 {
+	grid-area: m12;
+}
+#m11 {
+	grid-area: m11;
+}
+#m10 {
+	grid-area: m10;
+}
+#m9 {
+	grid-area: m9;
+}
+#m8 {
+	grid-area: m8;
+}
+#m7 {
+	grid-area: m7;
+}
+#m6 {
+	grid-area: m6;
+}
+#m5 {
+	grid-area: m5;
+}
+#m4 {
+	grid-area: m4;
+}
+#m3 {
+	grid-area: m3;
+}
+#m2 {
+	grid-area: m2;
+}
+#m1 {
+	grid-area: m1;
+}
+
+.bandeau {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.Calendar {
+  padding: 0;
+}
+
+@media screen and (width > 440px) {
+	.case {
+		grid-template-areas:
+			"m13 m3 m3"
+			"m6 m22 m19"
+      "m17 m22 m11"
+      "m24 m24 m18"
+      "m24 m24 m14"
+      "m9 m2 m20"
+      "m5 m23 m1"
+      "m5 m8 m21"
+      "m10 m16 m15"
+      "m7 m12 m4";
+	}
+  .Calendar {
+    padding: 28px;
+  }
+  img {
+    display: inline;
+  }
+  div {
+    justify-content: space-between;
+  }
+}
+
+@media screen and (width > 1040px) {
+  	.case {
+		grid-template-areas:
+			"m13 m3 m3 m6"
+			"m22 m19 m17 m15"
+      "m22 m11 m24 m24"
+      "m4 m18 m24 m24"
+      "m16 m12 m14 m9"
+      "m2 m2 m20 m5"
+      "m23 m1 m7 m5"
+      "m8 m1 m21 m10";
+	}
+  img {
+    display: inline;
+  }
+    .Calendar {
+    padding: 40px;
+  }
+  div {
+    justify-content: space-between;
+  }
+  h1 {
+    font-size: 64px;
+  }
+}
+
